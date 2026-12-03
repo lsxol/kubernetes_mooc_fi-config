@@ -6,10 +6,10 @@ resources:
 images:
 - name: lsxol/broadcaster
   newName: lsxol/broadcaster
-  newTag: "5.2"
+  newTag: "5.3"
 - name: lsxol/todo-app
   newName: lsxol/todo-app
-  newTag: "5.2"
+  newTag: "5.3"
 - name: lsxol/todo-backend-app
   newName: lsxol/todo-backend-app
-  newTag: "5.2"
+  newTag: "5.3"
